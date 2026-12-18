@@ -337,6 +337,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Economics**: [EconGraphs - Intuitive interactive visualizations of key concepts in economics](https://www.econgraphs.org)
 - **Economics: Banking**: :dart: [Sim CB - Sim Central Bank](https://benoitessiambre.com/macro.html), [Explanation](https://benoitessiambre.com/simcb.html)
 - **Games**: [Platformer Toolkit](https://gmtk.itch.io/platformer-toolkit) - Interactive video essay on movement in platform games.
+- **Genetics**: [Dihybrid Cross Calculator](https://crosscalc.com/) - Pick two parents' genotypes and see the gametes, Punnett square and ratios update.
 - **GitHub Actions**: [GitHub Actions Hero](https://github-actions-hero.vercel.app)
 - **Hajj**: :dart: [The Hajj Trail](https://www.hajjtrail.com/)
 - **Math, Physics, Chemistry, etc**: [PhET](https://phet.colorado.edu)
