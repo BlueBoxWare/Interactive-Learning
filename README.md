@@ -340,6 +340,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Genetics**: [Dihybrid Cross Calculator](https://crosscalc.com/) - Pick two parents' genotypes and see the gametes, Punnett square and ratios update.
 - **GitHub Actions**: [GitHub Actions Hero](https://github-actions-hero.vercel.app)
 - **Hajj**: :dart: [The Hajj Trail](https://www.hajjtrail.com/)
+- **Healthcare & Clinical Science**: [Health Vietnam Clinical Tools](https://healthvietnam.com/en/tools) - 41 free interactive browser-private medical and WHO Asia-Pacific calculators (BMI, TDEE, CKD-EPI 2021 eGFR, HbA1c, FIB-4, ASCVD) across 15 languages ([GitHub](https://github.com/healthvietnam/healthvietnam.com)).
 - **Math, Physics, Chemistry, etc**: [PhET](https://phet.colorado.edu)
 - **Math, Signals Processing, Algorithms**: [Visualizations on Statistics and Signal Processing](https://tools.laszlokorte.de)
 - **Math, Physics, Etc**: [Visualize It](https://visualize-it.github.io)
