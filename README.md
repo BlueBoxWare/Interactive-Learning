@@ -3,6 +3,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - :yellow_circle: - Account needed.
 - :desktop_computer: - Software: not online.
 - :dart: - Game: focus on challenges and puzzles, less on explaining.
+- :red_circle: - Currently broken or unavailable.
 
 ---
 
@@ -52,7 +53,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **L-Systems**: [Lindenmayer systems](http://jobtalle.com/lindenmayer_systems.html)
 - **Lexing**: [Rebuilding Babel: The Tokenizer](https://www.nan.fyi/tokenizer)
 - **Machine Learning**: [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
-- **Machine Learning**: [The Learning Machine: Machine Learning](https://the-learning-machine.com/article/ml/overview)
+- **Machine Learning**: :red_circle: [The Learning Machine: Machine Learning](https://the-learning-machine.com/article/ml/overview)
 - **Machine Learning**: [Why Some Models Leak Data](https://pair.withgoogle.com/explorables/data-leak/)
 - **Machine Learning**: [Datasets Have Worldviews](https://pair.withgoogle.com/explorables/dataset-worldviews/)
 - **Markov Chains**: [Markov Chains](https://setosa.io/blog/2014/07/26/markov-chains/index.html)
@@ -122,16 +123,15 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Programming Language Implementation**: [<Insert Language Name Here> - How to make interesting little languages](http://breuleux.net/blog/language-howto.html) [^2]
 - **Python**: [Futurecoder](https://futurecoder.io)
 - **Python**: :dart: [The Python Challenge](http://www.pythonchallenge.com)
-- **Python**: [Inside python dict - an explorable explanation](https://just-taking-a-ride.com/inside_python_dict/chapter1.html)
+- **Python**: :red_circle: [Inside python dict - an explorable explanation](https://just-taking-a-ride.com/inside_python_dict/chapter1.html)
 - **Python**: [Think Python - Devetry Edition](https://coding101.devetry.com)
-- **Python**: [Inside python dict - an explorable explanation](https://just-taking-a-ride.com/inside_python_dict/chapter1.html)
 - **Python**: [ANBU: Python Coding challenges](https://punkx.org/anbu/)
 - **React**: [Intro to React](https://codeamigo.dev/lessons/preview/54)
 - **Regular Expressions**: [RegexLearn](https://regexlearn.com/learn/regex101)
-- **Regular Expressions**: :yellow*circle: :dart: [Regex Crossword](https://regexcrossword.com?_ignore*)
+- **Regular Expressions**: :yellow_circle: :dart: [Regex Crossword](https://regexcrossword.com?_ignore_)
 - **Regular Expressions**: :dart: [Regex Golf](https://alf.nu/RegexGolf)
 - **Ruby**: [TryRuby - Learn programming with Ruby](https://try.ruby-lang.org)
-- **Ruby**: [RubyMonk - Interactive Ruby tutorials](https://rubymonk.com)
+- **Ruby**: :red_circle: [RubyMonk - Interactive Ruby tutorials](https://rubymonk.com)
 - **Scala**: [A Tour of Scala](http://scalatutorials.com/tour/)
 - **Scheme**: [Interactive overview of Scheme's semantics](https://blog.klipse.tech//scheme/2016/09/11/scheme-tutorial-1.html)
 - **Scheme**: [(learn 'scheme) - A Complete Environment for Learning Lisp](http://jaredkrinke.github.io/learn-scheme/)
@@ -193,7 +193,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Linear Algebra**: [Immersive linear algebra](http://immersivemath.com/ila/)
 - **Linear Algebra**: [inVectorize](http://www.invectorize.com)
 - **Linear Algebra**: [Invitation to Another Dimension](https://maxgoldste.in/itad/)
-- **Linear Algebra**: [The Learning Machine: Linear Algebra](https://the-learning-machine.com/article/linear-algebra/overview)
+- **Linear Algebra**: :red_circle: [The Learning Machine: Linear Algebra](https://the-learning-machine.com/article/linear-algebra/overview)
 - **Logic**: [The Incredible Proof Machine](https://incredible.pm/)
 - **Matrix**: [The Matrix Arcade](https://yizhe-ang.github.io/matrix-explorable//)
 - **Modal Logic**: [Modal Logic Playground](http://rkirsling.github.io/modallogic/)
@@ -228,6 +228,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Curl**: [Curl by example: Interactive guide](https://antonz.org/curl-by-example/)
 - **Databases**: [Build Your Own Database](https://www.nan.fyi/database)
 - **Docker**: :yellow_circle: [Play with Docker Classroom](https://training.play-with-docker.com)
+- **FAT 16**: [Understanding FAT16](https://fat16.asciitweezers.com/)
 - **Fish shell**: [Fish shell playground](https://rootnroll.com/d/fish-shell/)
 - **Git**: :desktop_computer: :dart: [Oh My Git!](https://ohmygit.org)
 - **Git**: [Learn Git Branching](https://learngitbranching.js.org)
@@ -266,7 +267,6 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Email: SPF, DKIM, DMARC**: [Learn and Test DMARC](https://www.learndmarc.com)
 - **Linux, security**: :dart: [OverTheWire](https://overthewire.org/wargames/)
 - **Networks**: [Network Learning Platform](https://packet.school/en/)
-- **Networks, Security**: :yellow_circle: :dart: [Netsim](https://netsim.erinn.io)
 - **Security**: :dart: [Web Application Exploits and Defenses](http://google-gruyere.appspot.com)
 - **Security**: :dart: [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
 - **SQL Injection** :dart: [SQL-Insekten](https://www.sql-insekten.de)
@@ -311,7 +311,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - [oPhysics: Interactive Physics Simulations](https://www.ophysics.com)
 - [Sandbox Physics: Interactive physics experiments in English and Chinese](https://sandboxphysics.com/)
 - [Inside Einstein's head - An explorable explanation of relativistic spacetime](https://www.lucify.com/inside-einsteins-head/)
-- [Why Do Astronauts Float in Space?](https://testtubegames.com/weightless.html)
+- [Why Do Astronauts Float in Space?](https://testtubegames.com/weightless.html?_ignore_)
 - [Gears](https://ciechanow.ski/gears/)
 
 # Psychology and Sociology
@@ -324,7 +324,7 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Signal Detection Theory**: [d'etectable - An Explorable Explanation of Signal Detection Theory](https://decidables.github.io/detectable/index.html)
 - [The Wisdom and/or Madness of Crowds](https://ncase.me/crowds/)
 - [Parable of the Polygons - An interactive story about how we divide ourselves, from the bottom up](https://ncase.me/polygons/)
-- [Hooked: how pokies are designed to be addictive](https://www.theguardian.com/australia-news/datablog/ng-interactive/2017/sep/28/hooked-how-pokies-are-designed-to-be-addictive)
+- [Hooked: how pokies are designed to be addictive](https://www.theguardian.com/australia-news/datablog/ng-interactive/2017/sep/28/hooked-how-pokies-are-designed-to-be-addictive?_ignore_)
 
 # Misc.
 
@@ -340,6 +340,8 @@ Websites, tutorials and software which allow you to learn tech and science stuff
 - **Genetics**: [Dihybrid Cross Calculator](https://crosscalc.com/) - Pick two parents' genotypes and see the gametes, Punnett square and ratios update.
 - **GitHub Actions**: [GitHub Actions Hero](https://github-actions-hero.vercel.app)
 - **Hajj**: :dart: [The Hajj Trail](https://www.hajjtrail.com/)
+- **Locks**: [How The Heck Do Locks Work?](https://perthirtysix.com/how-the-heck-do-locks-work)
+- **Locks**: [How a Combination Lock Works](https://mechanical-pencil.com/products/lock)
 - **Math, Physics, Chemistry, etc**: [PhET](https://phet.colorado.edu)
 - **Math, Signals Processing, Algorithms**: [Visualizations on Statistics and Signal Processing](https://tools.laszlokorte.de)
 - **Math, Physics, Etc**: [Visualize It](https://visualize-it.github.io)
